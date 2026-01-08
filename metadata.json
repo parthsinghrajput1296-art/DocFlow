@@ -1,0 +1,7 @@
+{
+  "name": "Copy of DocFlow - Clinical Decision Dashboard",
+  "description": "A high-performance patient management dashboard for doctors, focused on cognitive load reduction and patient continuity.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
